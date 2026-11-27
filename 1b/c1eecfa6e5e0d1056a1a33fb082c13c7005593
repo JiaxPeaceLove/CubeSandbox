@@ -1,0 +1,21 @@
+cube-lifecycle-manager/internal/sweeper/sweeper.go
+  s_28b4e458cad66d::t_e44f29406c31fe 287,395
+cube-lifecycle-manager/internal/sweeper/sweeper_trace_test.go
+  s_28b4e458cad66d::t_873ef4cf8b0b63 176-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1bc1eecfa6e5e0d1056a1a33fb082c13c7005593",
+  "prompts": {},
+  "sessions": {
+    "s_28b4e458cad66d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152ff-fc5a-7931-bed5-f0e6d5f2ce54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
