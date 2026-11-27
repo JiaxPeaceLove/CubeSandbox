@@ -1,0 +1,21 @@
+CubeProxy/lua/trace.lua
+  s_28b4e458cad66d::t_bc04b141d0ba37 71,345-348,374,388-392,643-645,647
+CubeProxy/tests/trace_test.lua
+  s_28b4e458cad66d::t_8666e71e813ea7 661,667,669,674-692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "103b6c5fd4fd4567dba11c9a34aadd16bc9dcab3",
+  "prompts": {},
+  "sessions": {
+    "s_28b4e458cad66d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152ff-fc5a-7931-bed5-f0e6d5f2ce54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
