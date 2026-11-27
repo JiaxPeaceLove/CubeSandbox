@@ -1,0 +1,50 @@
+agent/libs/protocols/protos/agent.proto
+  s_28b4e458cad66d::t_8f60522e30f103 22-23,624-638
+docs/zh/guide/tracing.md
+  s_28b4e458cad66d::t_7afb568b79059c 47,135,137,139
+CubeShim/shim/src/telemetry.rs
+  s_28b4e458cad66d::t_54b1d372a0d6d2 228
+  s_28b4e458cad66d::t_8f60522e30f103 143,146,208,216,237-257
+CubeShim/shim/src/guest_trace.rs
+  s_28b4e458cad66d::t_f33a30d8b4a653 36-40,257-262,264
+  s_28b4e458cad66d::t_66c859dcbfd144 256,263,265
+  s_28b4e458cad66d::t_8f60522e30f103 1-35,41-255,266-276
+agent/src/rpc.rs
+  s_28b4e458cad66d::t_8f60522e30f103 791-798,804,817,827,843,853,865,876,910,931,954,1010,1036,1077,1089,1116,1156,1184,1288,1315,1340,1538,1572,1588,1601,1634,1647,1660,1672,1718,1758
+CubeShim/protoc/protos/agent.proto
+  s_28b4e458cad66d::t_8f60522e30f103 22-23,612-626
+CubeShim/shim/src/sandbox/sb.rs
+  s_28b4e458cad66d::t_8f60522e30f103 251,254
+  s_28b4e458cad66d::t_e0dd0acf8d5bae 758
+  s_28b4e458cad66d::t_8eba2896ba9f99 102,144,252-253,269,723
+agent/src/main.rs
+  s_28b4e458cad66d::t_8f60522e30f103 40
+CubeShim/shim/src/lib.rs
+  s_28b4e458cad66d::t_8f60522e30f103 6
+docs/guide/tracing.md
+  s_28b4e458cad66d::t_7afb568b79059c 47,135,137,139
+agent/src/tracer.rs
+  s_28b4e458cad66d::t_8f60522e30f103 6-53,55-56,59-61,64-68,71-82,85-116,124-125,127-152
+CubeShim/protoc/src/agent.rs
+  s_28b4e458cad66d::t_c7a3f1347a328e 15464-15992,16245-16253
+CubeShim/protoc/src/agent_ttrpc.rs
+  s_28b4e458cad66d::t_f4c958e1a2e9e1 37-41,223-233,632-634,748-750
+agent/Cargo.lock
+  s_28b4e458cad66d::t_50cea3d44cf227 1571-1572,1583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "b7034100842b48b2edb355ae10f25c4c8f7732af",
+  "prompts": {},
+  "sessions": {
+    "s_28b4e458cad66d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152ff-fc5a-7931-bed5-f0e6d5f2ce54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
