@@ -1,0 +1,29 @@
+CubeProxy/lua/rewrite_phase.lua
+  s_c4db8d555d31fc::t_1a444844fe3ad8 9
+CubeProxy/lua/trace.lua
+  s_c4db8d555d31fc::t_63f7548e3f3b73 16-22,273-297,335-340,367-370,372,377-393,401,406-416,423-425,441-443,455
+CubeProxy/nginx.conf
+  s_c4db8d555d31fc::t_b2157661129e8c 428,481-483,496-498
+CubeProxy/tests/trace_test.lua
+  s_c4db8d555d31fc::t_af8a8930d56659 365-418
+docs/guide/tracing.md
+  s_c4db8d555d31fc::t_ee269de9e35bb1 34,76-80
+docs/zh/guide/tracing.md
+  s_c4db8d555d31fc::t_0280b011c18cc8 34,75-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "0a4c569cb6b20a2d6d4890af76ec1900c2dd631b",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
