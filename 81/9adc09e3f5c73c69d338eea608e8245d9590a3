@@ -1,0 +1,52 @@
+docs/guide/tracing.md
+  s_c4db8d555d31fc::t_aebd8519ac4c66 25
+  s_c4db8d555d31fc::t_08266e8577e46c 34,41,46,50,52,73-76,78-79,82,85-89,97-106
+CubeProxy/lua/path_rewrite_phase.lua
+  s_c4db8d555d31fc::t_72b43c017745e0 36
+CubeProxy/lua/rewrite_phase.lua
+  s_c4db8d555d31fc::t_8737a0c0eeffec 9-11,63
+CubeProxy/lua/trace.lua
+  s_c4db8d555d31fc::t_1c5dff8811c06e 36,59,63-71,125-126,137,140,146,149,216-219,245,259-263,279-288,303-310,316-320,342-350,383-395,398,410,412,434-436,438,447-448,450-456,458-459,461-465,468,486-487,491-493,497-499,502-507,538-542
+CubeProxy/start.sh
+  s_c4db8d555d31fc::t_1178aa32ee8dfd 319-330
+CubeProxy/tests/test_start.sh
+  s_c4db8d555d31fc::t_46df92532eb2fb 333-359,721
+CubeProxy/tests/trace_test.lua
+  s_c4db8d555d31fc::t_4c2396925cd0a3 22,26-28,34,70-80,180-184,186-194,197,216,245,274,276-283,335-336,338-349,353-362,370,394,546-553,559,562-564,572-573,580,585,588,590-601,603-608
+deploy/kubernetes/chart/templates/proxy.yaml
+  s_c4db8d555d31fc::t_baeb5ad910e08f 255,257
+deploy/kubernetes/chart/templates/validate.yaml
+  s_c4db8d555d31fc::t_df7828c8e8e231 1-12
+deploy/kubernetes/chart/values.yaml
+  s_c4db8d555d31fc::t_086f298edf6a3c 1161-1162
+deploy/one-click/cubeproxy/docker-compose.yaml.template
+  s_c4db8d555d31fc::t_b88607b29e1f5e 13-16
+deploy/one-click/env.example
+  s_c4db8d555d31fc::t_4010f0575b119d 262-267
+deploy/one-click/install.sh
+  s_c4db8d555d31fc::t_96c3700f8867f7 2363-2366
+deploy/one-click/lib/common.sh
+  s_c4db8d555d31fc::t_08476239ee8177 610-613
+deploy/one-click/scripts/one-click/up-cube-proxy.sh
+  s_c4db8d555d31fc::t_46a48bbef57c8e 108-111,245-256,267-270
+deploy/one-click/tests/test_toggle_inputs.sh
+  s_c4db8d555d31fc::t_bffefe09288d4f 53-56,79,93-96,501-521,523
+docs/zh/guide/tracing.md
+  s_c4db8d555d31fc::t_147302b133729f 25,34,41,46,50,52,73-75,77-78,81,84-87,95-98,100,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "819adc09e3f5c73c69d338eea608e8245d9590a3",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
