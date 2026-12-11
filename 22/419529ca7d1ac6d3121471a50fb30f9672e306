@@ -1,0 +1,35 @@
+CubeProxy/lua/init_worker_phase.lua
+  s_c4db8d555d31fc::t_172c7364bfbbfc 27-35
+CubeProxy/lua/log_phase.lua
+  s_c4db8d555d31fc::t_9f150b204c7ffe 2,19
+CubeProxy/lua/path_rewrite_phase.lua
+  s_c4db8d555d31fc::t_96666dca342e89 11-13,34
+CubeProxy/lua/rewrite_phase.lua
+  s_c4db8d555d31fc::t_7a42c358d18794 5-7,55
+CubeProxy/lua/trace.lua
+  s_c4db8d555d31fc::t_987b211aececa3 1-583
+CubeProxy/nginx.conf
+  s_c4db8d555d31fc::t_5abb74f5093640 25-32
+CubeProxy/tests/trace_test.lua
+  s_c4db8d555d31fc::t_027b1f5a0f29d8 1-577
+deploy/kubernetes/chart/templates/proxy.yaml
+  s_c4db8d555d31fc::t_aebd8519ac4c66 251-265
+deploy/kubernetes/chart/values.yaml
+  s_c4db8d555d31fc::t_aebd8519ac4c66 1126-1134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "22419529ca7d1ac6d3121471a50fb30f9672e306",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
