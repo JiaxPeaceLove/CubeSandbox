@@ -1,0 +1,47 @@
+CubeMaster/pkg/base/telemetry/telemetry.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 11,14-16,22-26,135
+  s_c4db8d555d31fc::t_06ca74cf008af5 133-134
+  s_c4db8d555d31fc::t_00f77c51585984 136-138
+Cubelet/services/cubebox/trace.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 1-266
+Cubelet/plugins/workflow/trace.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 1-19
+CubeMaster/pkg/service/sandbox/trace.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 1-202
+CubeMaster/pkg/base/telemetry/telemetry_test.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 9
+CubeMaster/pkg/templatecenter/trace.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 1-401
+Cubelet/pkg/telemetry/telemetry.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 10,14,16,22-26,33-34,78,87
+  s_c4db8d555d31fc::t_dc60b1da6e1c7d 86
+  s_c4db8d555d31fc::t_9afd2150f8742c 88-90
+CubeMaster/pkg/service/httpservice/cube/trace.go
+  s_c4db8d555d31fc::t_d2a0419706ec90 1-37
+deploy/kubernetes/images/scripts/test-source-modules.sh
+  s_d18e6ef67f7c84::t_bf26a69e70a56b 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "4d6bf27aba7f7eb651a3abd0b19fbbf29bb20c0c",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    },
+    "s_d18e6ef67f7c84": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63aa2640-77be-4d85-aee8-7c7fcf7632a7",
+        "model": "unknown"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
