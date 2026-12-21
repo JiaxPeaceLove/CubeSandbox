@@ -38,8 +38,8 @@ containerd 插桩还会记录 Task、RPC 和传输等 span，归属到对应调�
 有几点边界值得了解：
 
 - 绕过 CubeAPI 时，trace 会从 CubeMaster 开始；此时入口 span 是 CubeMaster 自己的 HTTP `POST /cube/...` span，未必带有具名的 `cubemaster.*` 业务名称。
-- 上下文传播采用 W3C Trace Context。未透传上下文的 SDK 发来的请求仍会在服务端生成完整 trace，只是缺少客户端自身的 span。
-- 克隆等由 SDK 组合的多次调用不会合并成同一条 trace。开启 Guest 追踪后，支持的 `cube-agent` RPC 会作为子 span 挂在对应 `cube-shim` span 下。
+- 上下文传播采用 W3C Trace Context。Go SDK 可以主动发起 trace：在应用环境中设置 `CUBE_TRACES_ENABLED=1`，控制面与数据面的每个请求都会携带 `traceparent` 请求头（见 Go SDK README）。未透传上下文的 SDK 发来的请求仍会在服务端生成完整 trace，只是缺少客户端自身的 span。
+- 除非 SDK 透传上下文，克隆等由 SDK 组合的多次调用不会合并成同一条 trace：开启追踪后，Go SDK 会让同一操作的全部请求（包括 `Clone` 的每一次 create）共享同一个 trace ID。开启 Guest 追踪后，支持的 `cube-agent` RPC 会作为子 span 挂在对应 `cube-shim` span 下。
 
 ### 空闲超时
 

@@ -13,7 +13,7 @@ import (
 
 func newControlHTTPClient(cfg Config) *http.Client {
 	transport := http.DefaultTransport.(*http.Transport).Clone()
-	return &http.Client{Timeout: cfg.RequestTimeout, Transport: transport}
+	return &http.Client{Timeout: cfg.RequestTimeout, Transport: wrapTransport(cfg, transport)}
 }
 
 func newDataHTTPClient(cfg Config) *http.Client {
@@ -35,5 +35,16 @@ func newDataHTTPClient(cfg Config) *http.Client {
 		}
 	}
 
-	return &http.Client{Transport: transport}
+	return &http.Client{Transport: wrapTransport(cfg, transport)}
+}
+
+// wrapTransport applies the optional Config.WrapTransport hook. A hook that
+// returns nil keeps the SDK-built transport.
+func wrapTransport(cfg Config, rt http.RoundTripper) http.RoundTripper {
+	if cfg.WrapTransport != nil {
+		if wrapped := cfg.WrapTransport(rt); wrapped != nil {
+			return wrapped
+		}
+	}
+	return rt
 }

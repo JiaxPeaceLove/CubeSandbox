@@ -306,6 +306,7 @@ func (s *Sandbox) Clone(ctx context.Context, opts CloneOptions) ([]*Sandbox, err
 	if err := s.ensureClient(); err != nil {
 		return nil, err
 	}
+	ctx = withClientTrace(ctx, s.client.config)
 	n := opts.N
 	if n <= 0 {
 		n = 1

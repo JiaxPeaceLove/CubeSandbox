@@ -23,10 +23,18 @@ export CUBE_SANDBOX_DOMAIN=cube.app
 # Template tried first when CreateOptions.MCP is set and TemplateID is empty;
 # CUBE_TEMPLATE_ID is used if it does not exist.
 export CUBE_MCP_TEMPLATE_ID=mcp-gateway
+
+# Optional W3C trace-context propagation (see docs/guide/tracing.md).
+export CUBE_TRACES_ENABLED=1
+# Client-side root sampling; same names and fallbacks as the server side.
+export OTEL_TRACES_SAMPLER=parentbased_traceidratio
+export OTEL_TRACES_SAMPLER_ARG=0.1
 ```
 
 `NewConfigFromEnv` also accepts `E2B_API_URL` and `E2B_API_KEY`; `CUBE_API_URL` and `CUBE_API_KEY` take precedence.
 `CUBE_PROXY_SCHEME` supports `http` and `https`; when omitted, port `443` defaults to `https` and other ports default to `http`.
+
+With `CUBE_TRACES_ENABLED` set, every control-plane and data-plane request carries a W3C `traceparent` header, so the server-side spans (CubeAPI, CubeProxy, CubeMaster, Cubelet and downstream) join one trace per SDK operation: all requests issued by one `Create` or `Clone` — including every parallel create of a `Clone` — share a single trace ID. The SDK generates trace/span IDs itself and never exports spans, so there are no new dependencies and no global tracer-provider changes; browse traces in the cluster's Tempo/Grafana as described in the tracing guide. To parent SDK requests under your application's own OpenTelemetry spans, set `Config.WrapTransport` to `otelhttp.NewTransport`.
 
 ## Create And Run Code
 

@@ -38,8 +38,8 @@ Containerd instrumentation adds Task, RPC, and transfer spans under the service 
 A few boundaries are worth knowing:
 
 - When CubeAPI is bypassed, a trace starts at CubeMaster; the entry span is CubeMaster's HTTP `POST /cube/...` span, which may not carry a named `cubemaster.*` business name.
-- Propagation uses W3C Trace Context. Requests from SDKs that do not propagate context are still traced server-side — you get the full server trace, just without the client's own spans.
-- Clone and other SDK-composed workflows are not merged into a single trace. When guest tracing is enabled, supported `cube-agent` RPCs appear under their parent `cube-shim` spans.
+- Propagation uses W3C Trace Context. The Go SDK can originate traces: set `CUBE_TRACES_ENABLED=1` in the application environment and every control- and data-plane request carries a `traceparent` header (see the Go SDK README). Requests from SDKs that do not propagate context are still traced server-side — you get the full server trace, just without the client's own spans.
+- Clone and other SDK-composed workflows are not merged into a single trace unless the SDK propagates context: with tracing enabled, the Go SDK gives every request of one operation — including all creates of a `Clone` — the same trace ID. When guest tracing is enabled, supported `cube-agent` RPCs appear under their parent `cube-shim` spans.
 
 ### Idle timeout
 

@@ -281,6 +281,7 @@ func (s *Sandbox) newEnvdRequest(ctx context.Context, method, path string, query
 		req.Header.Set("X-Access-Token", s.EnvdAccessToken)
 	}
 	s.addTrafficTokenHeaders(req)
+	setTraceparent(ctx, req, s.client.config)
 	return req, nil
 }
 

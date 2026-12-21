@@ -409,6 +409,7 @@ func (s *Sandbox) RunCode(ctx context.Context, code string, opts RunCodeOptions)
 	}
 	req.Header.Set("Content-Type", "application/json")
 	s.addTrafficTokenHeaders(req)
+	setTraceparent(ctx, req, s.client.config)
 
 	resp, err := s.client.dataHTTP.Do(req)
 	if err != nil {

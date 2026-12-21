@@ -66,6 +66,7 @@ func (c *Client) Close() error {
 }
 
 func (c *Client) Create(ctx context.Context, opts CreateOptions) (*Sandbox, error) {
+	ctx = withClientTrace(ctx, c.config)
 	payload, err := c.createPayload(opts)
 	if err != nil {
 		return nil, err
@@ -339,6 +340,7 @@ func (c *Client) newRequest(ctx context.Context, method, path string, body any) 
 	if c.config.APIKey != "" {
 		req.Header.Set("Authorization", "Bearer "+c.config.APIKey)
 	}
+	setTraceparent(ctx, req, c.config)
 	return req, nil
 }
 
