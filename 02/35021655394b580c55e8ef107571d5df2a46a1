@@ -1,0 +1,59 @@
+CubeMaster/pkg/base/config/config.go
+  s_8a65e12e489491::t_f5b13aacd3934b 494-499,509
+CubeMaster/pkg/localcache/node_cache.go
+  s_8a65e12e489491::t_2a45f5a4536954 513,522-533
+CubeMaster/pkg/localcache/redis_cache_test.go
+  s_8a65e12e489491::t_925e17d46bd844 266-286
+CubeMaster/pkg/selector/filter/cpufilter_test.go
+  s_8a65e12e489491::t_7636947f2bdf5e 115-116
+CubeMaster/pkg/selector/filter/node_safety.go
+  s_99106b8744072d::t_3e7122d01b5dac 57
+CubeMaster/pkg/selector/prefilter/prefilter.go
+  s_99106b8744072d::t_b5f45f35b53ae6 104,107
+CubeMaster/pkg/selector/prefilter/prefilter_test.go
+  s_8a65e12e489491::t_d52ac2f58ba602 70-74
+CubeOps/internal/nodemanagement/nodemetric/node_snapshot_store.go
+  s_8a65e12e489491::t_9ad04aac156ffe 10,34-56,71-81
+CubeOps/internal/nodemanagement/nodemetric/redis_metric.go
+  s_8a65e12e489491::t_1ed85ebbef4027 239-249,256,262-264,266-268,271,292-293,300-302,314
+CubeOps/internal/nodemanagement/nodemetric/redis_metric_test.go
+  s_8a65e12e489491::t_d1ba4bb49bdd0e 21,391-427
+CubeOps/internal/nodemanagement/service/service.go
+  s_8a65e12e489491::t_49480bffaef66d 238,249-252,256,264-275,325
+CubeOps/internal/nodemanagement/service/service_test.go
+  s_8a65e12e489491::t_b754d0e46fb630 540,599,612-637,1889-1897
+CubeOps/internal/nodemanagement/service/snapshot.go
+  s_8a65e12e489491::t_49b9dc00d44ddc 251-255
+Cubelet/pkg/cubelet/host_cpu.go
+  s_8a65e12e489491::t_ba6d31e075ce61 47-48,54-55
+Cubelet/pkg/cubelet/host_cpu_test.go
+  s_8a65e12e489491::t_ae5802d198e96c 43-47
+docs/guide/cubemaster-scheduler-config.md
+  s_99106b8744072d::t_37fb17305c6f7a 113-117
+docs/zh/guide/cubemaster-scheduler-config.md
+  s_99106b8744072d::t_d9f245afd0bcb4 113-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "0235021655394b580c55e8ef107571d5df2a46a1",
+  "prompts": {},
+  "sessions": {
+    "s_8a65e12e489491": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b54-f0c0-7303-b319-37a2ddfdf988",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    },
+    "s_99106b8744072d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23638-1ef4-7e92-8dcf-0425a5c6731a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
