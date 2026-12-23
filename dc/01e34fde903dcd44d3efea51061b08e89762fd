@@ -1,0 +1,43 @@
+CubeMaster/pkg/localcache/redis_cache_test.go
+  s_c4db8d555d31fc::t_aec4b71c7d6979 15,231-248
+CubeMaster/pkg/selector/filter/cpufilter_test.go
+  s_c4db8d555d31fc::t_0fd15892bbbff9 61-74
+CubeOps/internal/nodemanagement/model/node.go
+  s_c4db8d555d31fc::t_8f39d87957c9d0 108,123-130,211
+CubeOps/internal/nodemanagement/nodemetric/redis_metric.go
+  s_c4db8d555d31fc::t_a5fd63de1770e1 12,220,265-267,284-291,380-384
+CubeOps/internal/nodemanagement/service/service.go
+  s_c4db8d555d31fc::t_5fabe25efd7f45 254-257,369
+CubeOps/internal/nodemanagement/service/service_test.go
+  s_c4db8d555d31fc::t_fc5719347c9465 538-540,559-561,576-608,1269,1271,1297-1299
+CubeOps/internal/nodemanagement/service/snapshot.go
+  s_c4db8d555d31fc::t_17f2602da133bc 92-94,276
+Cubelet/pkg/cubelet/cubelet.go
+  s_c4db8d555d31fc::t_aeb7300f06065d 100
+Cubelet/pkg/cubelet/host_cpu.go
+  s_c4db8d555d31fc::t_85f980cc59cf47 1-41
+Cubelet/pkg/cubelet/host_cpu_test.go
+  s_c4db8d555d31fc::t_ac3c5d154797a1 1-35
+Cubelet/pkg/cubelet/node_status.go
+  s_c4db8d555d31fc::t_ac9b0a0c224c98 538-540
+Cubelet/pkg/masterclient/client.go
+  s_c4db8d555d31fc::t_413e8c663dea55 94
+Cubelet/pkg/masterclient/client_test.go
+  s_c4db8d555d31fc::t_c8d34d31f60894 57,59,74-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "dc01e34fde903dcd44d3efea51061b08e89762fd",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiaxu <18910286396@163.com>"
+    }
+  }
+}

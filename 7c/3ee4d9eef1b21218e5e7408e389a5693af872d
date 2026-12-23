@@ -1,0 +1,41 @@
+CubeMaster/pkg/service/httpservice/cube/node_idle.go
+  s_fc19053fe824d6::t_60112ba5009d48 78-82
+CubeMaster/pkg/service/httpservice/cube/sandbox_status_report_test.go
+  s_c4db8d555d31fc::t_f5d9a6ea492b98 179-200,232-233,237-247,321-322,326-338
+CubeMaster/pkg/service/httpservice/cube/trace.go
+  s_fc19053fe824d6::t_876a5ff309a7fd 12,30-52
+CubeMaster/pkg/service/sandbox/node_idle.go
+  s_fc19053fe824d6::t_97fa5ea82275e5 219-225,312
+CubeProxy/lua/sandbox_backend.lua
+  s_fc19053fe824d6::t_f46636ee7a11d5 293-294,296
+CubeProxy/tests/sandbox_backend_route_cache_test.lua
+  s_fc19053fe824d6::t_b322cefbaadb94 64,251-256,269
+docs/guide/tracing.md
+  s_c4db8d555d31fc::t_604cdd85bb6687 117
+docs/zh/guide/tracing.md
+  s_c4db8d555d31fc::t_f876b0456a960f 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7c3ee4d9eef1b21218e5e7408e389a5693af872d",
+  "prompts": {},
+  "sessions": {
+    "s_c4db8d555d31fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aff9-752c-7573-a32f-24c1d94af8b1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiaxu <18910286396@163.com>"
+    },
+    "s_fc19053fe824d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28883-ebc2-7462-abc2-1861feede5f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiaxu <18910286396@163.com>"
+    }
+  }
+}

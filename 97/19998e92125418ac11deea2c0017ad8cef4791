@@ -1,0 +1,39 @@
+deploy/one-click/install.sh
+  s_28b4e458cad66d::t_43d67d736b82b2 2060-2062
+deploy/one-click/lib/common.sh
+  s_28b4e458cad66d::t_43d67d736b82b2 519-520
+deploy/kubernetes/chart/values.yaml
+  s_28b4e458cad66d::t_a3c73d225c1a02 876-878
+docs/guide/tracing.md
+  s_28b4e458cad66d::t_f268fd219fd3ef 137-157
+  s_28b4e458cad66d::t_be3a0d99fb054c 159
+  s_28b4e458cad66d::t_728e1d14da5a4d 135-136,158
+docs/zh/guide/tracing.md
+  s_28b4e458cad66d::t_be3a0d99fb054c 166
+  s_28b4e458cad66d::t_728e1d14da5a4d 135-136,165
+  s_28b4e458cad66d::t_f268fd219fd3ef 137-164
+deploy/one-click/README.md
+  s_28b4e458cad66d::t_3ef1d74bf7b9a1 219-222
+deploy/one-click/README_zh.md
+  s_28b4e458cad66d::t_18e30595b9f0ba 189-192
+deploy/one-click/env.example
+  s_28b4e458cad66d::t_45ad7cb5bfd719 422-426
+deploy/one-click/tests/test_toggle_inputs.sh
+  s_28b4e458cad66d::t_bc59207d06b8d8 46,67-69,72-106,271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "9719998e92125418ac11deea2c0017ad8cef4791",
+  "prompts": {},
+  "sessions": {
+    "s_28b4e458cad66d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152ff-fc5a-7931-bed5-f0e6d5f2ce54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jiax2 <jiax2@chinatelecom.cn>"
+    }
+  }
+}
